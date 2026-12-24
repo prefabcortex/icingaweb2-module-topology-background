@@ -1,0 +1,48 @@
+# German translation of the Topology Background module.
+# This file is distributed under the same license as the module.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Topology Background Module\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-26 11:52+0000\n"
+"PO-Revision-Date: 2026-12-24 13:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: none\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "Background"
+msgstr "Hintergrund"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "How wide the picture is on the plan, an element is about 170 wide"
+msgstr "Wie breit das Bild auf dem Plan ist, ein Element ist etwa 170 breit"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "Left"
+msgstr "Links"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "Opacity in percent"
+msgstr "Deckkraft in Prozent"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "Top"
+msgstr "Oben"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "Where the left edge of the picture is on the plan"
+msgstr "Wo der linke Rand des Bildes auf dem Plan ist"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "Where the top edge of the picture is on the plan"
+msgstr "Wo der obere Rand des Bildes auf dem Plan ist"
+
+#: library/Topologybackground/ProvidedHook/Background.php
+msgid "Width"
+msgstr "Breite"
