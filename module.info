@@ -1,0 +1,8 @@
+Module: topologybackground
+Version: 1.0.0
+Requires:
+  Libraries: icinga-php-library (>=1.2.0)
+  Modules: topology (>=1.0.0)
+Description: Topology Background
+  A picture behind a plan of the topology module, like the floor plan of a
+  server room, a photo of a rack or a map.
